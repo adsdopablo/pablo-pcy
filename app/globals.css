@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest: #173d32;
+  --color-forest-deep: #0f2a22;
+  --color-olive: #657b4f;
+  --color-sand: #f5efe4;
+  --color-sand-deep: #ebe2d2;
+  --color-paper: #faf9f6;
+  --color-terracotta: #c47750;
+  --color-terracotta-deep: #a95f3b;
+  --color-ink: #222c27;
+  --color-muted: #56615b;
+  --color-whatsapp: #1f8f4e;
+  --color-messenger: #0a66d8;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-fraunces), ui-serif, Georgia, serif;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-padding-top: 5rem;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+  body {
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-terracotta);
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+  ::selection {
+    background: color-mix(in srgb, var(--color-terracotta) 30%, transparent);
+  }
+}
+
+/* Language gate: hidden before paint when a preference already exists (set by inline head script). */
+html[data-lang-chosen] #lang-gate {
+  display: none;
+}
+
+/* Native <dialog> contact modal */
+dialog.contact-dialog::backdrop {
+  background: rgb(15 42 34 / 0.55);
+  backdrop-filter: blur(3px);
+}
+@media (prefers-reduced-motion: no-preference) {
+  dialog.contact-dialog[open] {
+    animation: sheet-in 220ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  @keyframes sheet-in {
+    from {
+      opacity: 0;
+      transform: translateY(24px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+}
+
+.eyebrow {
+  font-family: var(--font-display);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+/* Subtle paper grain for editorial sections (pure CSS, no image request). */
+.grain {
+  background-image: radial-gradient(rgb(34 44 39 / 0.05) 1px, transparent 1px);
+  background-size: 4px 4px;
+}
+
+/* Leaflet tweaks */
+.leaflet-container {
+  font-family: var(--font-sans);
+  background: var(--color-sand);
+}
+
+html[data-consent-open] .sticky-cta {
+  display: none;
+}
