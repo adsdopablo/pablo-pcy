@@ -73,10 +73,11 @@ O script corrige a orientação, redimensiona para 1200 px e **descarta todos os
 Todos os CTAs abrem o **mesmo modal** (`<dialog>` nativo: ESC, clique fora, foco preso e devolvido, scroll bloqueado,
 bottom sheet no mobile). Só duas opções: WhatsApp (mensagem pré-preenchida no idioma, via `encodeURIComponent`) e Messenger.
 
-**Messenger:** `m.me/61574513840055` redireciona para `messenger.com/t/61574513840055`, mas não foi possível confirmar
-que abre uma conversa para este **perfil pessoal** (exige login). Por isso o padrão é o **perfil do Facebook**, com aviso
-“toque em Mensagem”. Depois de testar no celular e no desktop, troque via env:
-`NEXT_PUBLIC_MESSENGER_URL=https://m.me/61574513840055` e `NEXT_PUBLIC_MESSENGER_MODE=direct`.
+**Messenger:** link direto `https://www.messenger.com/t/61574513840055` (confirmado pelo Pablo). Para trocar, use
+`NEXT_PUBLIC_MESSENGER_URL`; se voltar a apontar para o perfil do Facebook, use também `NEXT_PUBLIC_MESSENGER_MODE=profile`
+(mostra o aviso “toque em Mensagem”).
+
+**Preço:** US$ 10 por pessoa/noite no destaque; casais US$ 8 por pessoa/noite no detalhamento e no FAQ (`config/site.ts`).
 
 ## Rastreamento
 

@@ -6,7 +6,7 @@ export const en = {
   meta: {
     title: "Rio Without Filters | Local Homestay in Rio de Janeiro, Brazil",
     description:
-      "Stay in a Brazilian home in Nilópolis for US$ 10 per night. Experience everyday Brazilian life, explore Rio independently and connect with different cultures.",
+      "Stay in a Brazilian home in Nilópolis for US$ 10 per person per night. Experience everyday Brazilian life, explore Rio independently and connect with different cultures.",
     ogAlt: "Pablo, the Brazilian host of Rio Without Filters, by Guanabara Bay in Rio de Janeiro",
   },
   a11y: {
@@ -31,7 +31,7 @@ export const en = {
     title: "Don't just visit Rio. Experience life as a local.",
     subtitle:
       "Stay in a Brazilian's home, meet new cultures, discover a different side of Rio de Janeiro and explore Brazil at your own pace.",
-    perNight: "/ night",
+    perNight: "/ person / night",
     priceNote: "An affordable stay. A local experience. A chance to make real connections.",
     cta: "Let's get to know each other",
     bullets: [
@@ -119,6 +119,7 @@ export const en = {
       "Breakfast, lunch, dinner, snacks, transport and tours are not included in the nightly rate.",
     ],
     galleryTitle: "Inside the house",
+    photoAlts: ["Bedroom with a bed, bookshelf and fan","Bedroom with a desk by the window","Living room with a tiled floor and an arch leading to the kitchen","Kitchen with a granite counter, sink and mosaic tiles","Shared bathroom with shower and toilet"],
     rooms: { bedroom: "Bedroom", living: "Living room", kitchen: "Kitchen", bathroom: "Bathroom", other: "Home" },
     cta: "Ask me about the house",
   },
@@ -234,7 +235,8 @@ export const en = {
   pricing: {
     kicker: "The stay",
     title: "An affordable stay with a different purpose.",
-    perNight: "per night",
+    perNight: "per person, per night",
+    couple: "Couples: US$ {couple} per person, per night.",
     paragraphs: [
       "My main motivation is to meet people from different parts of the world, share cultures and make new connections. That's why I chose to offer an affordable nightly rate for travelers interested in this kind of experience.",
       "The rate covers the accommodation agreed in advance. Meals, transport, laundry, tours and other personal expenses are the visitor's responsibility.",
@@ -268,7 +270,7 @@ export const en = {
     items: [
       { q: "Where is the house?", a: "In Nilópolis, a municipality in the Baixada Fluminense, in the metropolitan area of Rio de Janeiro. The full address is shared privately once the stay is confirmed." },
       { q: "Is the house near Copacabana?", a: "No, it's not in the South Zone. You can use public transport to reach the capital and other tourist spots, but trips need some planning." },
-      { q: "Does it really cost US$ 10 per night?", a: "Yes, that's the proposed nightly rate for the accommodation agreed in advance. Other expenses are not included." },
+      { q: "Does it really cost US$ 10 per person per night?", a: "Yes, that's the proposed rate per person, per night, for the accommodation agreed in advance. Couples pay US$ {couple} per person, per night. Other expenses are not included." },
       { q: "Are meals included?", a: "No. You can cook your own food, use delivery apps or buy food at local shops." },
       { q: "Can I use the kitchen?", a: "Yes, following the house-sharing conditions we agree on beforehand." },
       { q: "Is there a washing machine?", a: "No. There's an independent laundromat nearby that costs roughly US$ {laundry}, subject to change." },

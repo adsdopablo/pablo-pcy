@@ -15,9 +15,16 @@ export const hostPhotos: Photo[] = [
 /**
  * House gallery. Add REAL photos to public/images/house and list them here.
  * While this array is empty the gallery is not rendered at all (no placeholders).
- * `room` must be a key of dictionary `house.rooms`.
+ * `room` must be a key of dictionary `house.rooms`; `alt` is the index in `house.photoAlts`.
+ * Photos were converted with sharp, which drops all metadata (EXIF/GPS).
  */
-export const housePhotos: (Photo & { room: "bedroom" | "living" | "kitchen" | "bathroom" | "other" })[] = [];
+export const housePhotos: (Photo & { room: "bedroom" | "living" | "kitchen" | "bathroom" | "other"; alt: number })[] = [
+  { src: "/images/house/bedroom-1.jpg", width: 1122, height: 1402, room: "bedroom", alt: 0 },
+  { src: "/images/house/bedroom-2.jpg", width: 1122, height: 1402, room: "bedroom", alt: 1 },
+  { src: "/images/house/living.jpg", width: 1122, height: 1402, room: "living", alt: 2 },
+  { src: "/images/house/kitchen.jpg", width: 1122, height: 1402, room: "kitchen", alt: 3 },
+  { src: "/images/house/bathroom.jpg", width: 1122, height: 1402, room: "bathroom", alt: 4 },
+];
 
 /** Open Graph / social preview image (real photo of the host). */
 export const ogImage = { src: "/images/og/og-default.jpg", width: 1200, height: 630 };

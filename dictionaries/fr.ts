@@ -4,7 +4,7 @@ export const fr: Dictionary = {
   meta: {
     title: "Rio Without Filters | Séjour chez l'habitant à Rio de Janeiro, Brésil",
     description:
-      "Séjournez chez un Brésilien à Nilópolis pour 10 US$ la nuit. Vivez le quotidien brésilien, explorez Rio en toute liberté et rencontrez d'autres cultures.",
+      "Séjournez chez un Brésilien à Nilópolis pour 10 US$ par personne et par nuit. Vivez le quotidien brésilien, explorez Rio en toute liberté et rencontrez d'autres cultures.",
     ogAlt: "Pablo, l'hôte brésilien de Rio Without Filters, au bord de la baie de Guanabara à Rio de Janeiro",
   },
   a11y: {
@@ -29,7 +29,7 @@ export const fr: Dictionary = {
     title: "Ne vous contentez pas de visiter Rio. Vivez-le comme un habitant.",
     subtitle:
       "Séjournez chez un Brésilien, rencontrez de nouvelles cultures, découvrez une autre facette de Rio de Janeiro et explorez le Brésil à votre rythme.",
-    perNight: "/ nuit",
+    perNight: "/ pers. / nuit",
     priceNote: "Un séjour abordable. Une expérience locale. Une occasion de créer de vrais liens.",
     cta: "Faisons connaissance",
     bullets: [
@@ -117,6 +117,7 @@ export const fr: Dictionary = {
       "Le petit-déjeuner, le déjeuner, le dîner, les en-cas, les transports et les excursions ne sont pas compris dans le prix de la nuit.",
     ],
     galleryTitle: "À l'intérieur de la maison",
+    photoAlts: ["Chambre avec lit, étagère et ventilateur","Chambre avec un bureau près de la fenêtre","Salon carrelé avec une arche menant à la cuisine","Cuisine avec plan de travail en granit, évier et mosaïque","Salle de bains partagée avec douche et toilettes"],
     rooms: { bedroom: "Chambre", living: "Salon", kitchen: "Cuisine", bathroom: "Salle de bains", other: "Maison" },
     cta: "Posez-moi vos questions sur la maison",
   },
@@ -232,7 +233,8 @@ export const fr: Dictionary = {
   pricing: {
     kicker: "Le séjour",
     title: "Un séjour abordable, avec un autre objectif.",
-    perNight: "par nuit",
+    perNight: "par personne et par nuit",
+    couple: "Couples : {couple} US$ par personne et par nuit.",
     paragraphs: [
       "Ma principale motivation est de rencontrer des gens du monde entier, de partager des cultures et de créer de nouveaux liens. C'est pourquoi j'ai choisi de proposer un prix par nuit abordable aux voyageurs intéressés par ce type d'expérience.",
       "Le prix correspond au logement convenu à l'avance. Les repas, les transports, la laverie, les excursions et les autres dépenses personnelles sont à la charge du voyageur.",
@@ -266,7 +268,7 @@ export const fr: Dictionary = {
     items: [
       { q: "Où se trouve la maison ?", a: "À Nilópolis, une commune de la Baixada Fluminense, dans l'agglomération de Rio de Janeiro. L'adresse complète est communiquée en privé une fois le séjour confirmé." },
       { q: "La maison est-elle près de Copacabana ?", a: "Non, elle ne se trouve pas dans la Zone Sud. Les transports en commun permettent de rejoindre la capitale et d'autres sites touristiques, mais les trajets demandent un peu d'organisation." },
-      { q: "La nuit coûte-t-elle vraiment 10 US$ ?", a: "Oui, c'est le prix proposé par nuit pour le logement convenu à l'avance. Les autres dépenses ne sont pas comprises." },
+      { q: "La nuit coûte-t-elle vraiment 10 US$ par personne ?", a: "Oui, c'est le prix proposé par personne et par nuit pour le logement convenu à l'avance. Pour un couple, c'est {couple} US$ par personne et par nuit. Les autres dépenses ne sont pas comprises." },
       { q: "Les repas sont-ils compris ?", a: "Non. Vous pouvez cuisiner vous-même, utiliser des applications de livraison ou acheter de quoi manger dans les commerces du quartier." },
       { q: "Puis-je utiliser la cuisine ?", a: "Oui, dans le respect des règles de vie commune convenues à l'avance." },
       { q: "Y a-t-il un lave-linge ?", a: "Non. Une laverie indépendante se trouve à proximité, pour environ {laundry} US$, prix susceptible de changer." },

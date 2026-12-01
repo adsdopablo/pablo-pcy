@@ -21,11 +21,10 @@ export const siteConfig = {
     pricePerNight: 10,
     /** Approximate laundromat price (independent business, not affiliated). */
     laundryApprox: 4,
-    /**
-     * PENDING OWNER CONFIRMATION: is the price per person or per room?
-     * Leave null until confirmed — the page then does not state either.
-     */
-    priceUnit: null as null | "person" | "room",
+    /** Confirmed by the owner: the price is per person, per night. */
+    priceUnit: "person" as const,
+    /** Couples pay this amount per person, per night (shown in the pricing details and FAQ). */
+    couplePricePerPerson: 8,
   },
 
   contact: {
@@ -33,13 +32,12 @@ export const siteConfig = {
     whatsappDisplay: "+55 21 99072-9679",
     facebookProfileUrl: "https://www.facebook.com/profile.php?id=61574513840055",
     /**
-     * Messenger destination. `m.me/<id>` redirects to messenger.com/t/<id>, but it could not be
-     * verified that a direct thread opens for this personal profile, so the default is the
-     * Facebook profile (visitor taps "Message" there). After testing on desktop + mobile,
-     * set NEXT_PUBLIC_MESSENGER_URL=https://m.me/61574513840055 and NEXT_PUBLIC_MESSENGER_MODE=direct.
+     * Messenger destination — direct conversation link, confirmed working by the owner.
+     * Override with NEXT_PUBLIC_MESSENGER_URL. Set NEXT_PUBLIC_MESSENGER_MODE=profile to show the
+     * "tap Message" hint if you ever switch back to the Facebook profile URL.
      */
-    messengerUrl: process.env.NEXT_PUBLIC_MESSENGER_URL || "https://www.facebook.com/profile.php?id=61574513840055",
-    messengerMode: (process.env.NEXT_PUBLIC_MESSENGER_MODE === "direct" ? "direct" : "profile") as "direct" | "profile",
+    messengerUrl: process.env.NEXT_PUBLIC_MESSENGER_URL || "https://www.messenger.com/t/61574513840055",
+    messengerMode: (process.env.NEXT_PUBLIC_MESSENGER_MODE === "profile" ? "profile" : "direct") as "direct" | "profile",
   },
 
   tracking: {

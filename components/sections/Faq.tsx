@@ -7,7 +7,7 @@ import { track } from "@/lib/analytics";
 
 /** Native <details>/<summary> accordion: keyboard and screen-reader friendly by default. */
 export function Faq({ t }: { t: Dictionary["faq"] }) {
-  const vars = { laundry: siteConfig.pricing.laundryApprox };
+  const vars = { laundry: siteConfig.pricing.laundryApprox, couple: siteConfig.pricing.couplePricePerPerson };
   return (
     <section id="faq" aria-labelledby="faq-title" className="py-20 lg:py-28">
       <div className="mx-auto grid max-w-7xl gap-10 px-4 sm:px-6 lg:grid-cols-[0.7fr_1.3fr] lg:gap-16 lg:px-8">

@@ -4,14 +4,14 @@ Itens marcados ✅ foram feitos/verificados no desenvolvimento. Os demais depend
 
 ## Decisões pendentes do proprietário
 
-- [ ] **O valor de US$ 10 é por pessoa ou por quarto?** (`config/site.ts → pricing.priceUnit`). Hoje o site não diz nenhum dos dois.
+- ✅ Preço definido: **US$ 10 por pessoa, por noite**; casais pagam **US$ 8 por pessoa, por noite** (`config/site.ts → pricing`).
 - [ ] Forma de pagamento antecipado (Pix? Wise? PayPal?) e moeda de cobrança — não implementado no site.
 - [ ] Política de cancelamento e reembolso (nada foi inventado; rascunho em `docs/legal/`).
 - [ ] Regras de convivência definitivas (rascunho em `docs/legal/`).
 - [ ] Número máximo de hóspedes simultâneos e estadia mínima/máxima.
 - [ ] Confirmar comodidades antes de anunciar qualquer item extra (Wi-Fi e velocidade, roupa de cama, toalhas, ar-condicionado/ventilador, chave própria etc.). Nenhum foi incluído.
-- [ ] Fotos reais da casa (quarto, sala, cozinha, banheiro) → `config/photos.ts`. Sem elas a galeria fica oculta.
-- [ ] Testar o link do Messenger (`https://m.me/61574513840055`) logado e deslogado, no celular e no desktop. Se funcionar, mudar para o modo `direct` (ver README).
+- ✅ Fotos reais da casa adicionadas (quarto ×2, sala, cozinha, banheiro), sem metadados.
+- ✅ Messenger usa o link direto `https://www.messenger.com/t/61574513840055` (confirmado pelo Pablo). Ainda vale testar deslogado e dentro do app do Instagram.
 
 ## Enquadramento legal (verificar antes de anunciar comercialmente)
 

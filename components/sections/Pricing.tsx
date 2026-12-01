@@ -1,6 +1,7 @@
 import { Check, Minus } from "lucide-react";
 import type { Dictionary } from "@/dictionaries/en";
 import { siteConfig } from "@/config/site";
+import { fmt } from "@/lib/i18n";
 import { ContactButton } from "../contact/ContactButton";
 
 export function Pricing({ t }: { t: Dictionary["pricing"] }) {
@@ -18,6 +19,9 @@ export function Pricing({ t }: { t: Dictionary["pricing"] }) {
                 {siteConfig.pricing.currency} {siteConfig.pricing.pricePerNight}
               </span>
               <span className="font-display text-lg font-semibold text-white/70">{t.perNight}</span>
+            </p>
+            <p className="mt-4 inline-flex rounded-full bg-white/10 px-4 py-2 font-display text-sm font-semibold text-white">
+              {fmt(t.couple, { couple: siteConfig.pricing.couplePricePerPerson })}
             </p>
             <div className="mt-8 space-y-4 leading-relaxed text-white/80">
               {t.paragraphs.map((p) => (

@@ -55,10 +55,26 @@ export function House({ t }: { t: Dictionary }) {
         {housePhotos.length > 0 && (
           <div className="mt-14">
             <h3 className="text-xl font-bold text-forest">{h.galleryTitle}</h3>
-            <ul className="mt-5 grid grid-cols-2 gap-3 md:grid-cols-3" role="list">
-              {housePhotos.map((p) => (
-                <li key={p.src} className="relative aspect-[4/5] overflow-hidden rounded-2xl">
-                  <Image src={p.src} alt={h.rooms[p.room]} fill sizes="(min-width: 768px) 30vw, 46vw" className="object-cover" style={{ objectPosition: p.position }} />
+            <ul className="mt-5 grid grid-cols-2 gap-3 md:grid-cols-6" role="list">
+              {housePhotos.map((p, i) => (
+                <li
+                  key={p.src}
+                  className={`relative overflow-hidden rounded-2xl bg-sand-deep ${
+                    i === 0
+                      ? "col-span-2 aspect-[4/5] sm:aspect-[4/3] md:col-span-3 md:aspect-[4/5]"
+                      : i === 1
+                        ? "aspect-[4/5] md:col-span-3"
+                        : "aspect-[4/5] md:col-span-2"
+                  }`}
+                >
+                  <Image
+                    src={p.src}
+                    alt={h.photoAlts[p.alt] ?? h.rooms[p.room]}
+                    fill
+                    sizes={i < 2 ? "(min-width: 768px) 46vw, 92vw" : "(min-width: 768px) 30vw, 46vw"}
+                    className="object-cover"
+                    style={{ objectPosition: p.position }}
+                  />
                   <span className="absolute bottom-2 left-2 rounded-full bg-paper/90 px-3 py-1 text-xs font-semibold text-forest">{h.rooms[p.room]}</span>
                 </li>
               ))}

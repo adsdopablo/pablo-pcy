@@ -4,7 +4,7 @@ export const pt: Dictionary = {
   meta: {
     title: "Rio Without Filters | Hospedagem com morador local no Rio de Janeiro",
     description:
-      "Hospede-se na casa de um brasileiro em Nilópolis por US$ 10 a diária. Viva o cotidiano brasileiro, explore o Rio com independência e conecte-se com outras culturas.",
+      "Hospede-se na casa de um brasileiro em Nilópolis por US$ 10 por pessoa, por noite. Viva o cotidiano brasileiro, explore o Rio com independência e conecte-se com outras culturas.",
     ogAlt: "Pablo, o anfitrião brasileiro do Rio Without Filters, às margens da Baía de Guanabara, no Rio de Janeiro",
   },
   a11y: {
@@ -29,7 +29,7 @@ export const pt: Dictionary = {
     title: "Não apenas visite o Rio. Viva como um morador local.",
     subtitle:
       "Hospede-se na casa de um brasileiro, conheça novas culturas, descubra um lado diferente do Rio de Janeiro e explore o Brasil no seu próprio ritmo.",
-    perNight: "/ noite",
+    perNight: "/ pessoa / noite",
     priceNote: "Uma estadia acessível. Uma experiência local. Uma oportunidade de criar conexões reais.",
     cta: "Vamos nos conhecer",
     bullets: [
@@ -117,6 +117,7 @@ export const pt: Dictionary = {
       "Café da manhã, almoço, jantar, lanches, transporte e passeios não estão incluídos na diária.",
     ],
     galleryTitle: "Por dentro da casa",
+    photoAlts: ["Quarto com cama, estante e ventilador","Quarto com mesa de trabalho junto à janela","Sala com piso de cerâmica e um arco que leva à cozinha","Cozinha com bancada de granito, pia e pastilhas","Banheiro compartilhado com chuveiro e vaso sanitário"],
     rooms: { bedroom: "Quarto", living: "Sala", kitchen: "Cozinha", bathroom: "Banheiro", other: "Casa" },
     cta: "Pergunte-me sobre a casa",
   },
@@ -232,7 +233,8 @@ export const pt: Dictionary = {
   pricing: {
     kicker: "A estadia",
     title: "Uma estadia acessível, com um propósito diferente.",
-    perNight: "por noite",
+    perNight: "por pessoa, por noite",
+    couple: "Casais: US$ {couple} por pessoa, por noite.",
     paragraphs: [
       "Minha principal motivação é conhecer pessoas de diferentes partes do mundo, compartilhar culturas e criar novas conexões. Por isso, escolhi oferecer uma diária acessível para viajantes interessados nesse tipo de experiência.",
       "O valor corresponde à acomodação previamente combinada. Refeições, transporte, lavanderia, passeios e demais despesas pessoais são de responsabilidade do visitante.",
@@ -266,7 +268,7 @@ export const pt: Dictionary = {
     items: [
       { q: "Onde fica a casa?", a: "Em Nilópolis, município da Baixada Fluminense, na região metropolitana do Rio de Janeiro. O endereço completo é compartilhado de forma privada após a confirmação da estadia." },
       { q: "A casa fica perto de Copacabana?", a: "Não, ela não fica na Zona Sul. É possível usar o transporte público para chegar à capital e a outros pontos turísticos, mas os deslocamentos exigem planejamento." },
-      { q: "A diária realmente custa US$ 10?", a: "Sim, esse é o valor proposto por noite para a acomodação previamente combinada. As demais despesas não estão incluídas." },
+      { q: "A diária realmente custa US$ 10 por pessoa?", a: "Sim, esse é o valor proposto por pessoa, por noite, para a acomodação previamente combinada. Para casais, o valor é de US$ {couple} por pessoa, por noite. As demais despesas não estão incluídas." },
       { q: "As refeições estão incluídas?", a: "Não. Você poderá preparar sua própria comida, usar aplicativos de entrega ou comprar alimentos nos estabelecimentos da região." },
       { q: "Posso utilizar a cozinha?", a: "Sim, respeitando as condições de convivência previamente acordadas." },
       { q: "Existe máquina de lavar?", a: "Não. Há uma lavanderia independente nas proximidades, com custo aproximado de US$ {laundry}, sujeito a alterações." },

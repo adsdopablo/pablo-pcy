@@ -34,4 +34,5 @@ Foram redimensionadas e **todos os metadados (EXIF, GPS, XMP, IPTC) foram removi
 
 ## Fotos da casa
 
-Ainda não há. A galeria fica **oculta** até que fotos reais sejam adicionadas em `config/photos.ts` (`housePhotos`).
+Fotos reais fornecidas pelo Pablo: `public/images/house/bedroom-1.jpg`, `bedroom-2.jpg`, `living.jpg`, `kitchen.jpg`, `bathroom.jpg`.
+Convertidas de WebP para JPEG (1122×1402) com sharp, sem nenhum metadado (verificado: sem EXIF/XMP). Nenhuma edição de conteúdo.
