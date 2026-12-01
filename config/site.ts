@@ -16,6 +16,9 @@ export const siteConfig = {
     country: "Brazil",
   },
 
+  /** Planned maximum number of guests at the same time (shared rest areas). */
+  capacity: { maxGuests: 7 },
+
   pricing: {
     currency: "US$",
     pricePerNight: 10,

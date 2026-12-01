@@ -7,12 +7,17 @@ import { track } from "@/lib/analytics";
 
 /** Native <details>/<summary> accordion: keyboard and screen-reader friendly by default. */
 export function Faq({ t }: { t: Dictionary["faq"] }) {
-  const vars = { laundry: siteConfig.pricing.laundryApprox, couple: siteConfig.pricing.couplePricePerPerson };
+  const vars = {
+    laundry: siteConfig.pricing.laundryApprox,
+    couple: siteConfig.pricing.couplePricePerPerson,
+    price: siteConfig.pricing.pricePerNight,
+    guests: siteConfig.capacity.maxGuests,
+  };
   return (
     <section id="faq" aria-labelledby="faq-title" className="py-20 lg:py-28">
       <div className="mx-auto grid max-w-7xl gap-10 px-4 sm:px-6 lg:grid-cols-[0.7fr_1.3fr] lg:gap-16 lg:px-8">
         <div>
-          <p className="eyebrow text-terracotta">{t.kicker}</p>
+          <p className="eyebrow text-terracotta-deep">{t.kicker}</p>
           <h2 id="faq-title" className="mt-3 text-3xl font-extrabold text-forest sm:text-4xl">
             {t.title}
           </h2>

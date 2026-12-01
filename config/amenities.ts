@@ -1,18 +1,15 @@
 /**
- * Confirmed amenities only. Do NOT add items (A/C, Wi-Fi speed, towels, bedding,
- * private bathroom, parking…) until the owner confirms them.
+ * What guests actually share. Confirmed by the owner (2026-12).
+ * Do NOT add items (A/C, Wi-Fi speed, towels, bedding, lockers, private room…) until confirmed.
  * `key` must exist in dictionary `house.amenities`.
  */
 export const amenities = [
-  { key: "bedroom", icon: "BedDouble" },
-  { key: "living", icon: "Sofa" },
+  { key: "restAreas", icon: "BedDouble" },
   { key: "mattress", icon: "Layers" },
+  { key: "ownGear", icon: "Tent" },
   { key: "kitchen", icon: "CookingPot" },
-  { key: "stove", icon: "Flame" },
-  { key: "fridge", icon: "Refrigerator" },
   { key: "bathroom", icon: "ShowerHead" },
   { key: "markets", icon: "ShoppingBasket" },
-  { key: "cook", icon: "Utensils" },
   { key: "laundry", icon: "WashingMachine" },
 ] as const;
 

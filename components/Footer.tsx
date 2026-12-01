@@ -33,7 +33,7 @@ export function Footer({ locale, t }: { locale: Locale; t: Dictionary }) {
           <p className="eyebrow text-white/60">{t.footer.contactTitle}</p>
           <p className="mt-4 text-sm text-white/75">{t.footer.contactText}</p>
           <ContactButton location="footer" variant="light" size="md" className="mt-4">
-            {t.nav.contact}
+            {t.nav.cta}
           </ContactButton>
           <p className="eyebrow mt-8 text-white/60">{t.a11y.language}</p>
           <div className="mt-3">

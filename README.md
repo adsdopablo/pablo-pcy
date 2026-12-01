@@ -5,7 +5,7 @@
 Landing page multilíngue (EN · ES · FR · DE · PT-BR) da iniciativa pessoal de hospedagem e intercâmbio cultural do Pablo, em Nilópolis (RJ).
 Feita para receber tráfego de Meta Ads (Instagram/Facebook), mobile-first.
 
-**Stack:** Next.js 16 (App Router, SSG) · React 19 · TypeScript · Tailwind CSS 4 · lucide-react · Embla Carousel · Leaflet + OpenStreetMap.
+**Stack:** Next.js 16 (App Router, SSG) · React 19 · TypeScript · Tailwind CSS 4 · lucide-react · Leaflet + OpenStreetMap.
 Sem Framer Motion (animações em CSS puro, respeitando `prefers-reduced-motion`).
 
 ## Rodar localmente
@@ -20,6 +20,14 @@ npm run build && npm start
 
 Requer Node.js ≥ 20.9.
 
+## Posicionamento (reformulação 2026-12)
+
+Hierarquia da mensagem: **1) hospedagem econômica → 2) experiência turística → 3) intercâmbio cultural → 4) anfitrião.**
+CTAs sempre sobre a viagem ("Consultar disponibilidade", "Verificar minhas datas"), nunca convites pessoais.
+Fatos de referência: US$ 10 por pessoa/noite (casais US$ 8 por pessoa), até 7 hóspedes, colchões no chão,
+sem quarto individual garantido, sem armários com chave, pagamento na chegada, sem multa por desistência.
+Nilópolis é a base; o conteúdo turístico cobre todo o Rio.
+
 ## Estrutura
 
 ```
@@ -28,9 +36,9 @@ app/
   [lang]/            /en /es /fr /de /pt — página completa, gerada estaticamente
   sitemap.ts robots.ts
 components/
-  sections/          Hero, Experience, Host (+HostCarousel), House, Explore, Location (+RegionMap),
-                     HowItWorks, WeekWeekend, Pricing, Connect, Faq, FinalCta
-  contact/           ContactProvider (modal único) + ContactButton (todos os CTAs)
+  sections/          Hero, Why, House, Expect (benefícios + preço), Location (+RegionMap), Explore,
+                     Host, HowItWorks, Rules (convivência), Faq, FinalCta
+  contact/           ContactProvider (modal) + ContactButton (CTAs) + ContactLinks (botões WhatsApp/Messenger)
   LanguageGate, LanguageSwitcher, Header, Footer, StickyCta, ConsentBanner, ClientBoot
 config/              ⚙️ TUDO que é editável: site.ts, photos.ts, amenities.ts, destinations.ts
 dictionaries/        en.ts (define o tipo), es.ts, fr.ts, de.ts, pt.ts

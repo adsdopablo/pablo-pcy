@@ -1,76 +1,74 @@
 import Image from "next/image";
-import { Check } from "lucide-react";
+import { ArrowDown, BadgeCheck, Globe2, MapPin, Users } from "lucide-react";
 import type { Dictionary } from "@/dictionaries/en";
 import { siteConfig } from "@/config/site";
-import { heroImage } from "@/config/destinations";
-import { hostPhotos } from "@/config/photos";
+import { housePhotos } from "@/config/photos";
 import { ContactButton } from "../contact/ContactButton";
+
+const chipIcons = [MapPin, Users, Globe2, BadgeCheck];
 
 export function Hero({ t }: { t: Dictionary }) {
   const h = t.hero;
-  const host = hostPhotos[0];
+  const main = housePhotos[0];
+  const second = housePhotos.find((p) => p.room === "kitchen") ?? housePhotos[1];
   return (
     <section id="hero" aria-labelledby="hero-title" className="relative overflow-hidden bg-sand grain">
-      <div className="mx-auto grid max-w-7xl gap-10 px-4 pb-14 pt-8 sm:px-6 sm:pt-12 lg:grid-cols-[1.05fr_0.95fr] lg:gap-14 lg:px-8 lg:pb-24 lg:pt-16">
+      <div className="mx-auto grid max-w-7xl gap-7 px-4 pb-14 pt-5 sm:gap-10 sm:px-6 sm:pt-12 lg:grid-cols-[1.08fr_0.92fr] lg:gap-14 lg:px-8 lg:pb-20 lg:pt-14">
         <div className="flex flex-col justify-center">
           <p className="eyebrow text-olive">{h.eyebrow}</p>
-          <h1 id="hero-title" className="mt-4 text-[2.35rem] font-extrabold leading-[1.02] text-forest sm:text-5xl lg:text-[4.1rem]">
+          <h1 id="hero-title" className="mt-4 text-[2.2rem] font-extrabold leading-[1.04] text-forest sm:text-5xl lg:text-[3.6rem]">
             {h.title}
           </h1>
           <p className="mt-5 max-w-xl text-lg leading-relaxed text-ink/80">{h.subtitle}</p>
 
-          <div className="mt-7 flex flex-wrap items-end gap-x-5 gap-y-2">
-            <p className="flex items-baseline gap-2 text-forest">
-              <span className="font-serif text-5xl leading-none sm:text-6xl">
-                {siteConfig.pricing.currency} {siteConfig.pricing.pricePerNight}
-              </span>
-              <span className="font-display text-lg font-semibold text-olive">{h.perNight}</span>
-            </p>
-            <p className="max-w-xs pb-1 font-serif text-base italic leading-snug text-muted">{h.priceNote}</p>
+          <div className="mt-7 inline-flex w-fit items-baseline gap-3 rounded-2xl bg-forest px-5 py-3 text-white shadow-sm">
+            <span className="whitespace-nowrap font-serif text-[2.6rem] leading-none sm:text-6xl">
+              {siteConfig.pricing.currency} {siteConfig.pricing.pricePerNight}
+            </span>
+            <span className="font-display text-base font-semibold text-white/85 sm:text-lg">{h.perPerson}</span>
           </div>
 
-          <div className="mt-8">
+          <ul className="mt-6 grid gap-2 text-[0.95rem] text-ink/90 sm:grid-cols-2" role="list">
+            {h.chips.map((c, i) => {
+              const Icon = chipIcons[i] ?? MapPin;
+              return (
+                <li key={c} className="flex items-center gap-2.5">
+                  <span className="grid size-7 shrink-0 place-items-center rounded-full bg-paper text-olive">
+                    <Icon className="size-4" aria-hidden />
+                  </span>
+                  <span className={i === 3 ? "font-semibold text-forest" : ""}>{c}</span>
+                </li>
+              );
+            })}
+          </ul>
+
+          <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
             <ContactButton location="hero" className="w-full sm:w-auto">
               {h.cta}
             </ContactButton>
+            <a
+              href="#house"
+              data-cta="view_accommodation"
+              className="inline-flex min-h-14 items-center justify-center gap-2 rounded-full border border-forest/25 px-6 font-display font-bold text-forest hover:bg-paper"
+            >
+              {h.ctaSecondary}
+              <ArrowDown className="size-4" aria-hidden />
+            </a>
           </div>
-
-          <ul className="mt-7 grid gap-2.5 text-[0.95rem] text-ink/85" role="list">
-            {h.bullets.map((b) => (
-              <li key={b} className="flex items-start gap-2.5">
-                <span className="mt-0.5 grid size-5 shrink-0 place-items-center rounded-full bg-olive/15 text-olive">
-                  <Check className="size-3.5" aria-hidden strokeWidth={3} />
-                </span>
-                {b}
-              </li>
-            ))}
-          </ul>
+          <p className="mt-3 text-sm text-muted">{h.reassurance}</p>
         </div>
 
-        <div className="relative">
-          <figure className="relative aspect-[4/5] overflow-hidden rounded-[2rem] shadow-xl sm:aspect-[5/4] lg:aspect-[4/5]">
-            <Image
-              src={heroImage.src}
-              alt={h.imageAlt}
-              fill
-              priority
-              fetchPriority="high"
-              sizes="(min-width: 1024px) 45vw, 100vw"
-              className="object-cover"
-            />
-            <figcaption className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/60 to-transparent px-5 pb-4 pt-12 text-white">
-              <span className="block font-display text-sm font-semibold">{h.imageCaption}</span>
-              <a href={heroImage.sourceUrl} target="_blank" rel="noopener noreferrer" className="text-[0.7rem] text-white/80 underline-offset-2 hover:underline">
-                {t.explore.photo}: {heroImage.credit} · {heroImage.license}
-                <span className="sr-only"> {t.a11y.newTab}</span>
-              </a>
+        <div className="relative order-first lg:order-none">
+          <figure className="relative aspect-[16/10] overflow-hidden rounded-[1.5rem] shadow-xl sm:aspect-[5/4] sm:rounded-[2rem] lg:aspect-[4/5]">
+            <Image src={main.src} alt={h.imageAlt} fill priority fetchPriority="high" sizes="(min-width: 1024px) 42vw, 100vw" className="object-cover" />
+            <figcaption className="absolute left-4 top-4 rounded-full bg-paper/90 px-3 py-1.5 text-xs font-semibold text-forest shadow-sm">
+              {h.imageCaption}
             </figcaption>
           </figure>
-          <div className="absolute -top-6 right-2 w-28 rotate-[4deg] rounded-2xl bg-paper p-1.5 shadow-xl sm:w-36 lg:-bottom-6 lg:-left-10 lg:right-auto lg:top-auto lg:w-44 lg:rotate-[-4deg]">
-            <div className="relative aspect-[4/5] overflow-hidden rounded-xl">
-              <Image src={host.src} alt={h.hostAlt} fill sizes="180px" className="object-cover" style={{ objectPosition: host.position }} />
+          <div className="absolute -bottom-6 -left-2 hidden w-36 overflow-hidden rounded-2xl border-4 border-paper shadow-xl sm:block lg:-left-8 lg:w-44">
+            <div className="relative aspect-[4/5]">
+              <Image src={second.src} alt={h.secondaryAlt} fill sizes="180px" className="object-cover" />
             </div>
-            <p className="px-1 pb-0.5 pt-1.5 text-center font-serif text-sm italic text-forest">Pablo</p>
           </div>
         </div>
       </div>

@@ -43,7 +43,7 @@ export function Header({ locale, t }: { locale: Locale; t: Dictionary }) {
           <LanguageDropdown current={locale} labels={t.a11y} />
           <div className="hidden sm:block">
             <ContactButton location="header" size="md" variant="forest" arrow={false}>
-              {t.nav.contact}
+              {t.nav.cta}
             </ContactButton>
           </div>
           <button

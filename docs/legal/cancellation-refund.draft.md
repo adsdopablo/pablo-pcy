@@ -1,9 +1,6 @@
-# Política de cancelamento e reembolso — RASCUNHO (pendente de aprovação)
+# Política de cancelamento — DEFINIDA pelo proprietário (2026-12)
 
-Nenhuma regra foi definida ainda. Decisões necessárias:
-
-- [DECIDIR] Prazo para cancelamento com reembolso integral (ex.: até X dias antes da chegada).
-- [DECIDIR] Reembolso parcial ou nenhum após esse prazo.
-- [DECIDIR] O que acontece se o anfitrião precisar cancelar (reembolso integral sugerido).
-- [DECIDIR] Saída antecipada: noites não utilizadas são reembolsadas?
-- [DECIDIR] Quem paga taxas da plataforma de pagamento/câmbio no reembolso.
+- Não há pagamento antecipado: o pagamento é feito na chegada, se o viajante decidir ficar.
+- Desistência ou não comparecimento: sem cobrança e sem multa.
+- Pede-se apenas que o viajante avise sobre mudanças de planos, quando possível.
+- [DECIDIR] Saída antecipada: as noites já pagas e não utilizadas são devolvidas?

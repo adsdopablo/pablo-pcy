@@ -23,7 +23,6 @@ Todos levam: `language`, `page_path` e, se existirem na sessão, `utm_source`, `
 | `whatsapp_click` | `contact_channel=whatsapp`, `cta_location` | clicou “Chat on WhatsApp” |
 | `messenger_click` | `contact_channel=messenger`, `cta_location`, `messenger_mode` | clicou “Chat on Messenger” |
 | `faq_open` | `faq_index`, `faq_question` | abriu uma pergunta |
-| `host_gallery_interaction` | `action` (`next`, `prev`, `dot`, `keyboard`, `swipe`), `slide_index` | carrossel de fotos |
 | `destination_card_click` | `destination_id`, `link_type` (`more_info`, `photo_credit`) | link de atrativo |
 | `scroll_depth` | `percent_scrolled` (25/50/75/90) | rolagem |
 
@@ -33,6 +32,10 @@ Todos levam: `language`, `page_path` e, se existirem na sessão, `utm_source`, `
 
 - CTAs: `<button id="cta-hero" data-cta="contact" data-cta-location="hero">` (ids: `cta-hero`, `cta-header`, `cta-accommodation`, `cta-pricing`, `cta-final-cta`, `cta-mobile-sticky`, `cta-footer`)
 - Modal: `<a id="btn-whatsapp" data-contact-channel="whatsapp" data-cta-location="…">` e `<a id="btn-messenger" …>`
+- CTA final (botões diretos, sem modal): `btn-whatsapp-final-cta` e `btn-messenger-final-cta` — disparam os mesmos eventos `whatsapp_click` / `messenger_click` com `cta_location=final_cta`.
+- Botão secundário do Hero “Conhecer a hospedagem”: `<a href="#house" data-cta="view_accommodation">` (âncora, não é conversão).
+
+> Desde a reformulação de 2026-12 o carrossel do anfitrião foi removido, então o evento `host_gallery_interaction` não é mais disparado.
 
 **Recomendado:** usar os eventos personalizados (abaixo) em vez de cliques — são mais estáveis.
 

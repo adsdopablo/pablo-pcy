@@ -5,10 +5,13 @@ Itens marcados ✅ foram feitos/verificados no desenvolvimento. Os demais depend
 ## Decisões pendentes do proprietário
 
 - ✅ Preço definido: **US$ 10 por pessoa, por noite**; casais pagam **US$ 8 por pessoa, por noite** (`config/site.ts → pricing`).
-- [ ] Forma de pagamento antecipado (Pix? Wise? PayPal?) e moeda de cobrança — não implementado no site.
-- [ ] Política de cancelamento e reembolso (nada foi inventado; rascunho em `docs/legal/`).
+- ✅ Pagamento: na chegada, sem pagamento antecipado e sem multa por desistência/não comparecimento.
+- ✅ Capacidade: até 7 hóspedes, áreas de descanso compartilhadas (quarto e sala), colchões no chão.
+- [ ] Forma de pagamento aceita na chegada (dinheiro em real/dólar? Pix? cartão?) — o site não especifica.
+- [ ] Horários de silêncio exatos (o site fala em "horários de descanso" sem definir horários).
+- ✅ Cancelamento: sem cobrança nem multa; pede-se apenas avisar quando possível.
 - [ ] Regras de convivência definitivas (rascunho em `docs/legal/`).
-- [ ] Número máximo de hóspedes simultâneos e estadia mínima/máxima.
+- [ ] Estadia mínima/máxima (não definida).
 - [ ] Confirmar comodidades antes de anunciar qualquer item extra (Wi-Fi e velocidade, roupa de cama, toalhas, ar-condicionado/ventilador, chave própria etc.). Nenhum foi incluído.
 - ✅ Fotos reais da casa adicionadas (quarto ×2, sala, cozinha, banheiro), sem metadados.
 - ✅ Messenger usa o link direto `https://www.messenger.com/t/61574513840055` (confirmado pelo Pablo). Ainda vale testar deslogado e dentro do app do Instagram.

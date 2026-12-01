@@ -6,18 +6,20 @@ import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { StickyCta } from "@/components/StickyCta";
 import { Hero } from "@/components/sections/Hero";
-import { Experience } from "@/components/sections/Experience";
-import { Host } from "@/components/sections/Host";
+import { Why } from "@/components/sections/Why";
 import { House } from "@/components/sections/House";
-import { Explore } from "@/components/sections/Explore";
+import { Expect } from "@/components/sections/Expect";
 import { Location } from "@/components/sections/Location";
+import { Explore } from "@/components/sections/Explore";
+import { Host } from "@/components/sections/Host";
 import { HowItWorks } from "@/components/sections/HowItWorks";
-import { WeekWeekend } from "@/components/sections/WeekWeekend";
-import { Pricing } from "@/components/sections/Pricing";
-import { Connect } from "@/components/sections/Connect";
+import { Rules } from "@/components/sections/Rules";
 import { Faq } from "@/components/sections/Faq";
 import { FinalCta } from "@/components/sections/FinalCta";
 
+/**
+ * Message hierarchy: 1) budget stay, 2) travel experience, 3) cultural exchange, 4) host.
+ */
 export default async function Page({ params }: { params: Promise<{ lang: string }> }) {
   const { lang } = await params;
   if (!isLocale(lang)) notFound();
@@ -27,17 +29,16 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
       <Header locale={lang} t={t} />
       <main id="main">
         <Hero t={t} />
-        <Experience t={t.experience} />
-        <Host t={t.host} />
+        <Why t={t.why} />
         <House t={t} />
-        <Explore t={t.explore} />
+        <Expect t={t.expect} />
         <Location t={t.location} />
+        <Explore t={t.explore} />
+        <Host t={t.host} />
         <HowItWorks t={t.how} />
-        <WeekWeekend t={t.week} />
-        <Pricing t={t.pricing} />
-        <Connect t={t.connect} />
+        <Rules t={t.rules} />
         <Faq t={t.faq} />
-        <FinalCta t={t.final} />
+        <FinalCta t={t.final} whatsappMessage={t.whatsappMessage} />
       </main>
       <Footer locale={lang} t={t} />
       <StickyCta label={t.sticky.cta} />
